@@ -4,6 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
+Carrd
 Chatujme.cz
 Codolio
 DeviantArt
@@ -17,7 +19,6 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
-Python.org Discussions
 Rarible
 Realmeye
 Reddit
@@ -35,11 +36,13 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
