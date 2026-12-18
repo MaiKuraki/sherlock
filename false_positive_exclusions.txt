@@ -1,5 +1,7 @@
+APClips
 Airliners
 AniWorld
+Anilist
 Apple Developer
 Apple Discussions
 Archive.org
@@ -15,7 +17,6 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
