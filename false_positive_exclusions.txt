@@ -36,6 +36,7 @@ Velog
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -44,7 +45,6 @@ hunting
 igromania
 interpals
 mercadolivre
-nnRU
 opennet
 phpRU
 social.tchncs.de
