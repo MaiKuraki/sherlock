@@ -4,12 +4,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BoardGameGeek
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitHub
 Hashnode
 Houzz
 Hubski
@@ -32,7 +35,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
